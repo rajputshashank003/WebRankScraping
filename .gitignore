@@ -1,0 +1,35 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment files (secrets)
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+logs/
+npm-debug.log*
+
+# Go (api/)
+api/bin/
+api/tmp/
+api/vendor/
+*.exe
+*.test
+*.out
+coverage.out
+
+# Node / React (client/)
+client/node_modules/
+client/dist/
+client/.vite/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# Claude Code local settings
+.claude/settings.local.json

@@ -1,0 +1,75 @@
+@import "tailwindcss";
+
+/* Design tokens: use these via Tailwind (bg-ink, text-muted, bg-brand…) instead of hex in JSX */
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-display: "Inter Tight", "Inter", ui-sans-serif, system-ui, sans-serif;
+
+  --color-ink: #0b1020;
+  --color-ink-soft: #1b2236;
+  --color-muted: #5d6678;
+  --color-subtle: #8b93a5;
+  --color-line: #e6e8ef;
+  --color-line-strong: #d5d9e3;
+  --color-canvas: #f6f7fb;
+  --color-surface: #ffffff;
+
+  --color-brand: #5b5bf6;
+  --color-brand-strong: #4338ca;
+  --color-brand-soft: #eef0ff;
+  --color-violet: #8b5cf6;
+
+  /* Rank trend colors (same meaning as the exported sheet) */
+  --color-up: #0f9f6e;
+  --color-up-soft: #e3f6ee;
+  --color-down: #e0475b;
+  --color-down-soft: #fdebee;
+  --color-same: #b7791f;
+  --color-same-soft: #fdf4dc;
+
+  --shadow-card: 0 1px 2px rgb(16 24 40 / 0.04), 0 4px 16px -4px rgb(16 24 40 / 0.06);
+  --shadow-lift: 0 2px 4px rgb(16 24 40 / 0.04), 0 18px 40px -12px rgb(30 34 80 / 0.18);
+  --shadow-glow: 0 10px 30px -8px rgb(91 91 246 / 0.55);
+}
+
+html {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+  -webkit-tap-highlight-color: transparent;
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-canvas text-ink font-sans;
+}
+
+::selection {
+  background: rgb(91 91 246 / 0.18);
+}
+
+/* Thin, quiet scrollbars for the rank table */
+.scrollbar-thin {
+  scrollbar-width: thin;
+  scrollbar-color: var(--color-line-strong) transparent;
+}
+
+@keyframes shimmer {
+  100% {
+    transform: translateX(100%);
+  }
+}
+.animate-shimmer {
+  animation: shimmer 1.5s infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  ::before,
+  ::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
