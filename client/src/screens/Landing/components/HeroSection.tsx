@@ -90,7 +90,7 @@ export default function HeroSection() {
                                 <FileSpreadsheet size={14} className="text-up" />
                                 City pages · Bangalore, Mumbai, Hyderabad
                             </div>
-                            <span className="ml-auto rounded-full bg-up-soft px-2.5 py-1 text-[11px] font-bold text-up">Scraped today</span>
+                            <span className="ml-auto rounded-full bg-brand-soft px-2.5 py-1 text-[11px] font-bold text-brand">Sample preview</span>
                         </div>
                         <div className="scrollbar-thin overflow-x-auto">
                             <table className="w-full min-w-[640px] text-left text-sm">
